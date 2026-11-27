@@ -393,6 +393,25 @@
       .cb-kana { font-size: clamp(52px, 8vw, 84px); font-weight: 900; line-height: 1.1; color: var(--ink); letter-spacing: 0.06em; }
       .cb-side .cb-note { font-size: 13px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink); }
 
+      /* ---------- latest update banner (home page highlight) ---------- */
+      .update-banner {
+        background: var(--bg); border: 3px solid var(--ink); border-radius: 18px;
+        box-shadow: 6px 6px 0 rgba(20, 20, 20, 0.35); padding: 26px 28px;
+      }
+      .update-banner .kicker { color: var(--accent-ink); margin-bottom: 10px; }
+      .update-banner h3 { margin: 0 0 12px; font-size: clamp(26px, 4.5vw, 40px); font-weight: 900; text-transform: uppercase; letter-spacing: -0.015em; line-height: 1.05; color: var(--ink); }
+      .update-banner p.ub-text { margin: 0 0 18px; color: var(--ink); font-size: 16px; font-weight: 600; max-width: 72ch; }
+      .ub-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+      .ub-pill {
+        font-size: 12.5px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase;
+        border: 2px solid var(--ink); border-radius: 999px; padding: 8px 14px; color: var(--ink);
+        background: transparent;
+      }
+      .ub-pill.hot { background: var(--accent); border-color: var(--accent); color: #fff; }
+      .ub-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+      .update-banner .btn { background: var(--ink); color: var(--bg); box-shadow: 4px 4px 0 rgba(20, 20, 20, 0.3); }
+      .update-banner .btn.ghost { background: transparent; color: var(--ink); border-color: var(--ink); box-shadow: none; }
+
       .course-view { padding: 26px 0 10px; }
       .course-view .g-tag { color: var(--accent-ink); display: inline-block; margin-bottom: 14px; font-size: 13px; }
       .course-view h1 { font-size: clamp(36px, 7.4vw, 64px); line-height: 0.98; letter-spacing: -0.018em; font-weight: 900; text-transform: uppercase; margin: 0 0 18px; max-width: 16ch; }
