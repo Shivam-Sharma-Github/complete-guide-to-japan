@@ -1418,6 +1418,72 @@
               "サンプルの人の人生を写さないでください。スタイルを写してください。それから、あなたの本当の学校、仕事、試験を書いてください。"
             ]
           }
+        },
+        {
+          id: "india-japan-bridge-community", section: "help",
+          keywords: "community discord india japan bridge indians in japan group help network community samudaay समुदाय कम्युनिटी भारतीय जापान में コミュニティ インド人 日本 助け合い",
+          sources: [ { label: "Community Reel - Instagram @shivam_bhai_japan", url: "https://www.instagram.com/reel/DgVdktaT510/" } ],
+          reel: "https://www.instagram.com/reel/DgVdktaT510/",
+          en: {
+            title: "India–Japan Bridge Community — You Are Not Alone",
+            simple: "A free community of Indians living in Japan, helping each other with correct information. It is on Discord and it is called India-Japan Bridge. One rule sits above everything: right information must always be FREE. No fees, no agents, no selling — only Indians helping Indians, like one family. In school we all said the pledge: India is my country and all Indians are my brothers and sisters. This community is that line, alive in Japan.",
+            steps: [
+              "Who is it for? Every Indian living in Japan — any visa (TITP, SSW, Engineer, Student, any other), any job, any age, any city. Your visa does not decide your value here. Everyone is equal.",
+              "What is inside? Separate rooms for separate topics, so the right people answer you: SSW, TITP & Ikusei Shuro, Engineer & IT jobs, Students, Kaigo & Care work, Tax, Pension & Insurance, City-wise Help (find Indians near your city), and a General room for everyday talk.",
+              "Verified Knowledge room: only checked information with an official source is posted here. Members can read it, only the Core Team can post — so wrong information cannot spread.",
+              "Company Sessions room: when a Japanese company talks with us (interviews and real hiring information), the simple summary comes here first.",
+              "Rule 0 — the biggest rule: NO PERSONAL QUESTIONS. Nobody will ever ask your name, phone number, email, salary, company name, or any document. You are known by your TOPIC — what you can help with — not by your private details.",
+              "More rules: only correct information, with a source. No fees, no agents, no money business of any kind — words like fees and payment are blocked automatically. Respect everyone. Helping is always free, forever.",
+              "How does joining work? Step by step, slowly and safely. First, 10 founding members (Sahayogi) join in December 2026 through a short form. The form asks only 4 things: which topic you can help on, how you will help, one thing every Indian should know before coming to Japan, and that you accept the rules. No personal questions in the form either.",
+              "After the founding members, joining will open wider in steps. Announcements come on Instagram @shivam_bhai_japan. Till then, comment your CITY and your FIELD on the community reel — that is how we are making the first map of Indians in Japan.",
+              "You are in India and preparing to come? Read the free guides on this website first — every guide here is free. When you reach Japan, this family will be waiting for you."
+            ],
+            traps: [
+              "This community is 100% free, forever. If anyone asks you for money in this community's name, it is fraud — report it.",
+              "Never share your personal documents (passport, residence card, certificates) with anyone in the community. Real applications happen only on official websites.",
+              "The invite link is shared step by step, only through the official Instagram @shivam_bhai_japan. Do not trust links from unknown accounts."
+            ]
+          },
+          hi: {
+            title: "India–Japan Bridge Community — आप अकेले नहीं हैं",
+            simple: "Japan में रहने वाले Indians की एक FREE community, जहाँ सब एक-दूसरे की मदद करते हैं — सही जानकारी के साथ। ये Discord पर है और इसका नाम है India-Japan Bridge। सबसे ऊपर एक ही नियम है: सही जानकारी हमेशा FREE होनी चाहिए। कोई fees नहीं, कोई agent नहीं, कोई बेचना नहीं — सिर्फ़ Indians की मदद Indians के लिए, एक परिवार की तरह। School में हम सबने प्रतिज्ञा बोली थी: India is my country and all Indians are my brothers and sisters। ये community उसी line को Japan में ज़िंदा करती है।",
+            steps: [
+              "ये किसके लिए है? Japan में रहने वाले हर Indian के लिए — कोई भी वीज़ा हो (TITP, SSW, Engineer, Student, या कोई और), कोई भी काम, कोई भी उम्र, कोई भी city। यहाँ आपका वीज़ा आपकी कीमत तय नहीं करता। सब बराबर हैं।",
+              "अंदर क्या है? हर topic के अलग कमरे, ताकि सही लोग आपको जवाब दें: SSW, TITP व Ikusei Shuro, Engineer व IT jobs, Students, Kaigo व Care work, Tax, Pension व Insurance, City-wise Help (अपने city के पास के Indians खोजें), और रोज़ की बातचीत के लिए General कमरा।",
+              "Verified Knowledge कमरा: यहाँ सिर्फ़ check की हुई जानकारी, official source के साथ डलती है। Members सिर्फ़ पढ़ सकते हैं, post सिर्फ़ Core Team करती है — ताकि ग़लत जानकारी फैल ही न सके।",
+              "Company Sessions कमरा: जब कोई Japanese company हमसे बात करती है (interviews और असली hiring जानकारी), उसकी आसान summary सबसे पहले यहीं आती है।",
+              "नियम 0 — सबसे बड़ा नियम: कोई PERSONAL सवाल नहीं। कोई कभी आपका नाम, phone number, email, salary, company का नाम, या कोई document नहीं माँगेगा। यहाँ आपकी पहचान आपके TOPIC से है — आप किसमें मदद कर सकते हैं — आपकी private details से नहीं।",
+              "बाकी नियम: सिर्फ़ सही जानकारी, source के साथ। कोई fees नहीं, कोई agent नहीं, पैसे का कोई धंधा नहीं — fees और payment जैसे शब्द अपने आप रुक जाते हैं। सबका सम्मान करें। मदद हमेशा FREE है, हमेशा रहेगी।",
+              "जुड़ना कैसे होगा? धीरे-धीरे, सुरक्षित तरीक़े से। पहले, December 2026 में 10 founding members (Sahayogi) एक छोटे से form से जुड़ेंगे। Form में सिर्फ़ 4 चीज़ें पूछी जाती हैं: आप किस topic में मदद कर सकते हैं, कैसे मदद करेंगे, एक बात जो हर Indian को Japan आने से पहले पता होनी चाहिए, और नियमों की सहमति। Form में भी कोई personal सवाल नहीं है।",
+              "Founding members के बाद, जुड़ना चरणों में और खुलेगा। घोषणा Instagram @shivam_bhai_japan पर आएगी। तब तक, community वाली reel पर अपना CITY और FIELD comment करें — इसी से Japan के Indians का पहला map बन रहा है।",
+              "आप India में हैं और आने की तैयारी कर रहे हैं? पहले इस website की FREE guides पढ़ें — यहाँ हर guide free है। जब आप Japan पहुँचेंगे, ये परिवार आपका इंतज़ार कर रहा होगा।"
+            ],
+            traps: [
+              "ये community 100% FREE है, हमेशा। अगर कोई इस community के नाम पर पैसे माँगे, तो वो fraud है — report करें।",
+              "अपने personal documents (passport, residence card, certificates) community में किसी के साथ कभी share न करें। असली applications सिर्फ़ official websites पर होती हैं।",
+              "Invite link चरणों में, सिर्फ़ official Instagram @shivam_bhai_japan से मिलेगा। अनजान accounts के links पर भरोसा न करें।"
+            ]
+          },
+          ja: {
+            title: "India-Japan Bridge Community — あなたは一人ではありません",
+            simple: "日本に住むインド人の、無料のコミュニティです。正しい情報で助け合います。Discordにあり、名前は「India-Japan Bridge」です。いちばん上のルールは1つだけです: 正しい情報は、いつも無料でなければなりません。料金なし、エージェントなし、販売なし。インド人がインド人を助けます。家族のように。学校でみんなが言った約束: India is my country and all Indians are my brothers and sisters。このコミュニティは、その言葉を日本で生かします。",
+            steps: [
+              "誰のためですか？日本に住むすべてのインド人のためです。どのビザでも（TITP、SSW、エンジニア、学生、その他）、どの仕事でも、どの年齢でも、どの町でも大丈夫です。ここでは、ビザがあなたの価値を決めません。みんな平等です。",
+              "中には何がありますか？トピックごとに別の部屋があります。正しい人が答えられます: SSW、TITPと育成就労、エンジニアとITの仕事、学生、介護の仕事、税金・年金・保険、町ごとの助け（あなたの町の近くのインド人を探せます）、毎日の話のためのGeneralの部屋。",
+              "Verified Knowledgeの部屋: ここには、確認した情報だけが、公式の出典と一緒に載ります。メンバーは読むだけです。書けるのはCore Teamだけです。まちがった情報は広がりません。",
+              "Company Sessionsの部屋: 日本の会社が私たちと話すとき（インタビューと本当の採用の情報）、簡単なまとめがまずここに来ます。",
+              "ルール0 — いちばん大きいルール: 個人的な質問は禁止です。誰もあなたの名前、電話番号、メール、給料、会社の名前、書類を聞きません。ここでは、あなたのトピック（何を助けられるか）があなたを表します。個人的な詳しいことではありません。",
+              "他のルール: 正しい情報だけ、出典と一緒に。料金なし、エージェントなし、お金の商売は一切なし。feesやpaymentのような言葉は自動で止まります。みんなを尊重してください。助けることは、いつも無料です。ずっと無料です。",
+              "参加はどうなりますか？ゆっくり、安全に、順番に開きます。まず、2026年12月に10人の最初のメンバー（Sahayogi）が、短いフォームで参加します。フォームで聞くのは4つだけです: どのトピックを助けられるか、どう助けるか、日本に来る前にすべてのインド人が知るべきこと1つ、ルールを守る約束。フォームにも個人的な質問はありません。",
+              "最初のメンバーの後、参加は順番にもっと開きます。お知らせはInstagram @shivam_bhai_japanに来ます。それまでは、コミュニティの動画にあなたの町（CITY）と分野（FIELD）をコメントしてください。それで日本にいるインド人の最初の地図を作っています。",
+              "インドにいて、日本に来る準備をしていますか？まず、このウェブサイトの無料ガイドを読んでください。ここのガイドは全部無料です。日本に着いたら、この家族があなたを待っています。"
+            ],
+            traps: [
+              "このコミュニティは100%無料です。ずっと無料です。このコミュニティの名前でお金を求める人がいたら、それは詐欺です。報告してください。",
+              "あなたの個人的な書類（パスポート、在留カード、証明書）を、コミュニティの誰にも見せないでください。本当の申し込みは、公式ウェブサイトだけでします。",
+              "招待リンクは順番に、公式Instagram @shivam_bhai_japanからだけ来ます。知らないアカウントのリンクを信じないでください。"
+            ]
+          }
         }
       ];
 
@@ -1728,7 +1794,6 @@
           updText: "ISA - the government office that gives visas - announced on 24 Nov 2026: how full every SSW job field is will now be published every month. Before, this number came only once in about 6 months - that is why the Restaurant field closed suddenly. Latest official numbers (end of Aug 2026): Restaurant 98.2% full - only 908 of 50,000 seats left, new entry stopped. Food factories 77.4% · Construction 69.1% · Care (Kaigo) 65.5% · Agriculture 62.3%. But factory work is only 32.2% full - more than 1,35,000 seats still open - and Hotels just 19.7%. Check your field's number every month: when a field nears 100%, its door can close.",
           updPillNew: "New",
           updPillSource: "Source: ISA (official)",
-          updTableCta: "SEE EVERY FIELD'S SEATS — FULL TABLE",
           updCta: "See the official numbers",
           updGuideCta: "Read the SSW & TITP guide",
           linksWord: "links",
@@ -1833,7 +1898,6 @@
           updText: "ISA - जापान की सरकार का वह दफ़्तर जो वीज़ा देता है - ने 24 Nov 2026 को घोषित किया है: अब हर SSW काम की जगह कितनी भर गई है, यह number हर महीने मिलेगा। पहले यह number करीब 6 महीने में एक बार आता था - इसीलिए Restaurant का काम अचानक बंद हो गया था। ताज़ा official number (Aug 2026 के अंत तक): Restaurant 98.2% भर गया - 50,000 जगहों में सिर्फ़ 908 बचीं, नया प्रवेश बंद। खाना बनाने की Factory 77.4% · Construction 69.1% · Care (Kaigo) 65.5% · खेती 62.3%। लेकिन Factory का काम सिर्फ़ 32.2% भरा है - 1,35,000 से ज़्यादा जगह अभी खाली है - और Hotel सिर्फ़ 19.7%। अपने काम का number हर महीने देखें: जो काम 100% के पास पहुँचा, उसका दरवाज़ा बंद हो सकता है।",
           updPillNew: "नया",
           updPillSource: "Source: ISA (official)",
-          updTableCta: "हर FIELD की जगह देखें — पूरी TABLE",
           updCta: "Official number देखें",
           updGuideCta: "SSW और TITP गाइड पढ़ें",
           linksWord: "लिंक",
@@ -1938,7 +2002,6 @@
           updText: "ISA（出入国在留管理庁（しゅつにゅうこくざいりゅうかんりちょう））は2026年11月24日に発表（はっぴょう）しました。SSWの仕事の分野ごとに、何人入ったかが毎月わかります。前は、6か月に1回だけでした。だから、外食（がいしょく）の仕事は急（きゅう）に止まりました。新しい公式（こうしき）の数字（2026年8月の終わり）：外食 98.2%（50,000人の中で908人だけ残っています。新しく入ることは止まっています）· 飲食料品製造（いんしょくりょうひんせいぞう）77.4% · 建設（けんせつ）69.1% · 介護（かいご）65.5% · 農業（のうぎょう）62.3%。でも、工業製品製造（こうぎょうせいひんせいぞう）は32.2%だけです。135,000人以上、まだ空（あ）いています。宿泊（しゅくはく）は19.7%です。自分の分野の数字を毎月見てください。100%に近い分野は、止まるかもしれません。",
           updPillNew: "NEW",
           updPillSource: "出典（しゅってん）：ISA（公式）",
-          updTableCta: "全分野の人数を見る — 全表",
           updCta: "公式の数字を見る",
           updGuideCta: "SSWとTITPのガイドを読む",
           linksWord: "リンク",
