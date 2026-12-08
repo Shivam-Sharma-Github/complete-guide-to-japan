@@ -392,6 +392,7 @@
       }
       .cb-kana { font-size: clamp(52px, 8vw, 84px); font-weight: 900; line-height: 1.1; color: var(--ink); letter-spacing: 0.06em; }
       .cb-side .cb-note { font-size: 13px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink); }
+      .cb-chibi { width: 100%; max-width: 290px; height: auto; display: block; border: 3px solid var(--ink); border-radius: 14px; background: #fff; margin-bottom: 12px; }
 
       /* ---------- latest update banner (home page highlight) ---------- */
       .update-banner {
