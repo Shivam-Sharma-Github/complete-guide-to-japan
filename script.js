@@ -467,7 +467,7 @@
               + '<span class="day-main"><span class="day-title">' + esc(c.title) + '</span>'
               + '<span class="day-detail" style="display:block">' + esc(c.detail) + '</span></span>'
               + '<span class="day-side"><span class="day-date">' + esc(date) + '</span>'
-              + '<span class="day-pending">' + esc(t.coursePending) + '</span></span>'
+              + (d.reel ? '<a class="day-watch" href="' + d.reel + '" target="_blank" rel="noopener">' + esc(t.courseWatch || "Watch the Reel") + '</a>' : '<span class="day-pending">' + esc(t.coursePending) + '</span>') + '</span>'
               + '</div>';
           });
           weeks += '<div class="week-block"><div class="week-head"><h3>' + esc(w[lang].name) + '</h3>'
